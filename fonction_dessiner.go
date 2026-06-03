@@ -24,10 +24,7 @@ func dessiner_points(objet map[string]Coordonnees){
     `<rect width="100%" height="100%" fill="white"/>`,
 	)
 
-	min_longitude_objet := min_longitude_Afrique
-	max_longitude_objet := max_longitude_Afrique
-	min_latitude_objet := min_latitude_Afrique
-	max_latitude_objet := max_latitude_Afrique
+	min_longitude_objet, max_longitude_objet ,min_latitude_objet ,max_latitude_objet := minmax(objet )
 
 	for _, pays := range objet {
 		x := ((pays.longitude - min_longitude_objet) / (max_longitude_objet - min_longitude_objet) )* largeur + marge
