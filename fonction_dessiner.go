@@ -1,6 +1,7 @@
 package main 
-import "os"
-import "fmt"
+import (
+	"os"
+	"fmt")
 
 const marge float64 = 30
 var largeur float64 = 1000.0 - 2*marge
@@ -44,4 +45,14 @@ func dessiner_points(objet map[string]Coordonnees){
 
 	fmt.Fprintln(fichier, `</svg>`)
 
+}
+
+
+func dessiner_trajet(points map[string]Coord, trajet []string) {
+    for i := 0; i < len(trajet)-1; i++ {
+        p1 := points[trajet[i]]
+        p2 := points[trajet[i+1]]
+
+        (p1.latitude, p1.longitude, p2.latitude, p2.longitude)
+    }
 }

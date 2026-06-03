@@ -64,3 +64,30 @@ donnees["South Africa"] = Coordonnees{latitude: -30.559482, longitude: 22.937506
 donnees["Zambia"] = Coordonnees{latitude: -13.133897, longitude: 27.849332}
 donnees["Zimbabwe"] = Coordonnees{latitude: -19.015438, longitude: 29.154857}
 }
+
+
+func bounds(objet map[string]Coord) (minLat, maxLat, minLon, maxLon float64) {
+	minLat = math.Inf(1)
+	maxLat = math.Inf(-1)
+	minLon = math.Inf(1)
+	maxLon = math.Inf(-1)
+
+	for _, c := range objet {
+		if c.X < minLat {
+			minLat = c.X
+		}
+		if c.X > maxLat {
+			maxLat = c.X
+		}
+		if c.Y < minLon {
+			minLon = c.Y
+		}
+		if c.Y > maxLon {
+			maxLon = c.Y
+		}
+	}
+
+	return
+}
+
+
