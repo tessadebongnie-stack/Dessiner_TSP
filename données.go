@@ -1,5 +1,7 @@
 package main 
 
+import "math"
+
 // données de l'Afrique 
 
 type Coordonnees struct {
@@ -66,24 +68,24 @@ donnees["Zimbabwe"] = Coordonnees{latitude: -19.015438, longitude: 29.154857}
 }
 
 
-func bounds(objet map[string]Coord) (minLat, maxLat, minLon, maxLon float64) {
+func minmax(objet map[string]Coordonnees) (minLat, maxLat, minLon, maxLon float64) {
 	minLat = math.Inf(1)
 	maxLat = math.Inf(-1)
 	minLon = math.Inf(1)
 	maxLon = math.Inf(-1)
 
 	for _, c := range objet {
-		if c.X < minLat {
-			minLat = c.X
+		if c.latitude < minLat {
+			minLat = c.latitude
 		}
-		if c.X > maxLat {
-			maxLat = c.X
+		if c.latitude > maxLat {
+			maxLat = c.latitude
 		}
-		if c.Y < minLon {
-			minLon = c.Y
+		if c.longitude < minLon {
+			minLon = c.longitude
 		}
-		if c.Y > maxLon {
-			maxLon = c.Y
+		if c.longitude > maxLon {
+			maxLon = c.longitude
 		}
 	}
 
