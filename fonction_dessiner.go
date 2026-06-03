@@ -48,11 +48,36 @@ func dessiner_points(objet map[string]Coordonnees){
 }
 
 
-func dessiner_trajet(points map[string]Coord, trajet []string) {
-    for i := 0; i < len(trajet)-1; i++ {
-        p1 := points[trajet[i]]
-        p2 := points[trajet[i+1]]
+func dessinerTrajet(
+	fichier *os.File,
+	objet map[string]Coordonnees,
+	trajet []string,
+) {
+	for i := 0; i < len(trajet)-1; i++ {
 
-        DrawLine(p1.latitude, p1.longitude, p2.latitude, p2.longitude)
-    }
+		p1 := objet[trajet[i]]
+		p2 := objet[trajet[i+1]]
+
+		x1 := ((p1.longitude - min_longitude_Afrique) /
+			(max_longitude_Afrique - min_longitude_Afrique)) *
+			largeur + marge
+
+		y1 := ((max_latitude_Afrique - p1.latitude) /
+			(max_latitude_Afrique - min_latitude_Afrique)) *
+			hauteur + marge
+
+		x2 := ((p2.longitude - min_longitude_Afrique) /
+			(max_longitude_Afrique - min_longitude_Afrique)) *
+			largeur + marge
+
+		y2 := ((max_latitude_Afrique - p2.latitude) /
+			(max_latitude_Afrique - min_latitude_Afrique)) *
+			hauteur + marge
+
+		fmt.Fprintf(
+			fichier,
+			`<line x1="%.2f" y1="%.2f" x2="%.2f" y2="%.2f" stroke="red" stroke-width="2"/>`,
+			x1, y1, x2, y2,
+		)
+	}
 }
