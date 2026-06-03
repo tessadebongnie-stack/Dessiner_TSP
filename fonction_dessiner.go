@@ -53,6 +53,6 @@ func dessiner_trajet(points map[string]Coord, trajet []string) {
         p1 := points[trajet[i]]
         p2 := points[trajet[i+1]]
 
-        (p1.latitude, p1.longitude, p2.latitude, p2.longitude)
+        DrawLine(p1.latitude, p1.longitude, p2.latitude, p2.longitude)
     }
 }
