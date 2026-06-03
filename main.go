@@ -2,5 +2,6 @@ package main
 
 func main() {
 
-	dessiner_points(donnees)
+	europe := Europe()
+	dessiner_points(europe)
 }
