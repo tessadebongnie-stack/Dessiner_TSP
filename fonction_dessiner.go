@@ -67,7 +67,7 @@ func dessiner_points(objet map[string]Coordonnees) {
 
 	min_latitude_objet, max_latitude_objet, min_longitude_objet, max_longitude_objet := minmax(objet)
 
-	for _, pays := range objet {
+	for nom , pays := range objet {
 		x := ((pays.longitude-min_longitude_objet)/(max_longitude_objet-min_longitude_objet))*largeur + marge
 		y := ((max_latitude_objet-pays.latitude)/(max_latitude_objet-min_latitude_objet))*hauteur + marge
 
@@ -77,6 +77,14 @@ func dessiner_points(objet map[string]Coordonnees) {
 			x,
 			y,
 		)
+
+		fmt.Fprintf(
+		fichier,
+		`<text x="%.2f" y="%.2f" fill="white" font-size="12">%s</text>`+"\n",
+		x+5,
+		y-5,
+		nom,
+)
 
 	}
 
@@ -103,7 +111,7 @@ func dessiner_trajet(objet map[string]Coordonnees, trajet []string) {
 
 	min_latitude_objet, max_latitude_objet, min_longitude_objet, max_longitude_objet := minmax(objet)
 
-	for _, pays := range objet {
+	for nom, pays := range objet {
 		x := ((pays.longitude-min_longitude_objet)/(max_longitude_objet-min_longitude_objet))*largeur + marge
 		y := ((max_latitude_objet-pays.latitude)/(max_latitude_objet-min_latitude_objet))*hauteur + marge
 
@@ -113,7 +121,13 @@ func dessiner_trajet(objet map[string]Coordonnees, trajet []string) {
 			x,
 			y,
 		)
-
+		fmt.Fprintf(
+		fichier,
+		`<text x="%.2f" y="%.2f" fill="white" font-size="12">%s</text>`+"\n",
+		x+5,
+		y-5,
+		nom,
+		)
 	}
 
 	Trajet(fichier, objet, trajet)
