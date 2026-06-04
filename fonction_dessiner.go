@@ -80,7 +80,7 @@ func dessiner_points(objet map[string]Coordonnees) {
 
 		fmt.Fprintf(
 		fichier,
-		`<text x="%.2f" y="%.2f" fill="white" font-size="12">%s</text>`+"\n",
+		`<text x="%.2f" y="%.2f" fill="black" font-size="12">%s</text>`+"\n",
 		x+5,
 		y-5,
 		nom,
@@ -123,7 +123,7 @@ func dessiner_trajet(objet map[string]Coordonnees, trajet []string) {
 		)
 		fmt.Fprintf(
 		fichier,
-		`<text x="%.2f" y="%.2f" fill="white" font-size="12">%s</text>`+"\n",
+		`<text x="%.2f" y="%.2f" fill="black" font-size="12">%s</text>`+"\n",
 		x+5,
 		y-5,
 		nom,
