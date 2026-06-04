@@ -21,7 +21,7 @@ func Trajet(
 		p1 := objet[trajet[i]]
 		p2 := objet[trajet[i+1]]
 
-		min_longitude_objet, max_longitude_objet, min_latitude_objet, max_latitude_objet := minmax(objet)
+		min_latitude_objet, max_latitude_objet, min_longitude_objet, max_longitude_objet := minmax(objet)
 
 		x1 := ((p1.longitude-min_longitude_objet)/
 			(max_longitude_objet-min_longitude_objet))*
