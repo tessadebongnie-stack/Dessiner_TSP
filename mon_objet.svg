@@ -1,3 +1,50 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="800">
 <rect width="100%" height="100%" fill="white"/>
-<circle cx="334.30" cy="513.50" r="3" fill="black "/><circle cx="1028.62" cy="614.75" r="3" fill="black "/><circle cx="887.54" cy="915.23" r="3" fill="black "/><circle cx="745.43" cy="847.67" r="3" fill="black "/><circle cx="572.19" cy="612.62" r="3" fill="black "/><circle cx="748.96" cy="457.55" r="3" fill="black "/><circle cx="946.71" cy="600.56" r="3" fill="black "/><circle cx="460.81" cy="533.80" r="3" fill="black "/><circle cx="908.86" cy="534.65" r="3" fill="black "/><circle cx="934.69" cy="883.87" r="3" fill="black "/><circle cx="1066.31" cy="521.63" r="3" fill="black "/><circle cx="254.32" cy="494.63" r="3" fill="black "/><circle cx="727.02" cy="347.04" r="3" fill="black "/><circle cx="1285.13" cy="662.03" r="3" fill="black "/><circle cx="1149.59" cy="562.18" r="3" fill="black "/><circle cx="881.94" cy="747.90" r="3" fill="black "/><circle cx="900.98" cy="807.63" r="3" fill="black "/><circle cx="417.45" cy="436.06" r="3" fill="black "/><circle cx="1315.18" cy="821.17" r="3" fill="black "/><circle cx="976.05" cy="749.12" r="3" fill="black "/><circle cx="993.96" cy="804.08" r="3" fill="black "/><circle cx="329.43" cy="859.71" r="3" fill="black "/><circle cx="499.94" cy="329.79" r="3" fill="black "/><circle cx="1096.95" cy="494.41" r="3" fill="black "/><circle cx="287.78" cy="368.57" r="3" fill="black "/><circle cx="252.42" cy="477.98" r="3" fill="black "/><circle cx="625.50" cy="597.74" r="3" fill="black "/><circle cx="338.20" cy="549.22" r="3" fill="black "/><circle cx="316.15" cy="401.15" r="3" fill="black "/><circle cx="1285.77" cy="828.96" r="3" fill="black "/><circle cx="925.01" cy="342.11" r="3" fill="black "/><circle cx="1159.36" cy="805.11" r="3" fill="black "/><circle cx="593.61" cy="435.68" r="3" fill="black "/><circle cx="602.27" cy="522.27" r="3" fill="black "/><circle cx="487.76" cy="526.97" r="3" fill="black "/><circle cx="984.61" cy="679.19" r="3" fill="black "/><circle cx="1134.52" cy="744.79" r="3" fill="black "/><circle cx="810.29" cy="924.87" r="3" fill="black "/><circle cx="303.91" cy="528.58" r="3" fill="black "/><circle cx="264.93" cy="467.27" r="3" fill="black "/><circle cx="614.85" cy="270.35" r="3" fill="black "/><circle cx="1055.99" cy="460.34" r="3" fill="black "/><circle cx="645.07" cy="622.67" r="3" fill="black "/><circle cx="1115.64" cy="735.11" r="3" fill="black "/><circle cx="372.28" cy="291.63" r="3" fill="black "/><circle cx="911.47" cy="634.21" r="3" fill="black "/><circle cx="916.48" cy="483.87" r="3" fill="black "/></svg>
+<circle cx="602.27" cy="522.27" r="3" fill="black "/><text x="607.27" y="517.27" fill="white" font-size="12">Nigeria</text>
+<circle cx="460.81" cy="533.80" r="3" fill="black "/><text x="465.81" y="528.80" fill="white" font-size="12">Ghana</text>
+<circle cx="1028.62" cy="614.75" r="3" fill="black "/><text x="1033.62" y="609.75" fill="white" font-size="12">Kenya</text>
+<circle cx="976.05" cy="749.12" r="3" fill="black "/><text x="981.05" y="744.12" fill="white" font-size="12">Malawi</text>
+<circle cx="745.43" cy="847.67" r="3" fill="black "/><text x="750.43" y="842.67" fill="white" font-size="12">Namibia</text>
+<circle cx="908.86" cy="534.65" r="3" fill="black "/><text x="913.86" y="529.65" fill="white" font-size="12">South Sudan</text>
+<circle cx="934.69" cy="883.87" r="3" fill="black "/><text x="939.69" y="878.87" fill="white" font-size="12">Swaziland</text>
+<circle cx="614.85" cy="270.35" r="3" fill="black "/><text x="619.85" y="265.35" fill="white" font-size="12">Tunisia</text>
+<circle cx="499.94" cy="329.79" r="3" fill="black "/><text x="504.94" y="324.79" fill="white" font-size="12">Algeria</text>
+<circle cx="645.07" cy="622.67" r="3" fill="black "/><text x="650.07" y="617.67" fill="white" font-size="12">Gabon</text>
+<circle cx="625.50" cy="597.74" r="3" fill="black "/><text x="630.50" y="592.74" fill="white" font-size="12">Equatorial Guinea</text>
+<circle cx="372.28" cy="291.63" r="3" fill="black "/><text x="377.28" y="286.63" fill="white" font-size="12">Morocco</text>
+<circle cx="993.96" cy="804.08" r="3" fill="black "/><text x="998.96" y="799.08" fill="white" font-size="12">Mozambique</text>
+<circle cx="1285.77" cy="828.96" r="3" fill="black "/><text x="1290.77" y="823.96" fill="white" font-size="12">Réunion</text>
+<circle cx="1134.52" cy="744.79" r="3" fill="black "/><text x="1139.52" y="739.79" fill="white" font-size="12">Mayotte</text>
+<circle cx="316.15" cy="401.15" r="3" fill="black "/><text x="321.15" y="396.15" fill="white" font-size="12">Mauritania</text>
+<circle cx="911.47" cy="634.21" r="3" fill="black "/><text x="916.47" y="629.21" fill="white" font-size="12">Rwanda</text>
+<circle cx="303.91" cy="528.58" r="3" fill="black "/><text x="308.91" y="523.58" fill="white" font-size="12">Sierra Leone</text>
+<circle cx="264.93" cy="467.27" r="3" fill="black "/><text x="269.93" y="462.27" fill="white" font-size="12">Senegal</text>
+<circle cx="946.71" cy="600.56" r="3" fill="black "/><text x="951.71" y="595.56" fill="white" font-size="12">Uganda</text>
+<circle cx="900.98" cy="807.63" r="3" fill="black "/><text x="905.98" y="802.63" fill="white" font-size="12">Zimbabwe</text>
+<circle cx="727.02" cy="347.04" r="3" fill="black "/><text x="732.02" y="342.04" fill="white" font-size="12">Libya</text>
+<circle cx="1159.36" cy="805.11" r="3" fill="black "/><text x="1164.36" y="800.11" fill="white" font-size="12">Madagascar</text>
+<circle cx="334.30" cy="513.50" r="3" fill="black "/><text x="339.30" y="508.50" fill="white" font-size="12">Guinea</text>
+<circle cx="338.20" cy="549.22" r="3" fill="black "/><text x="343.20" y="544.22" fill="white" font-size="12">Liberia</text>
+<circle cx="887.54" cy="915.23" r="3" fill="black "/><text x="892.54" y="910.23" fill="white" font-size="12">Lesotho</text>
+<circle cx="1315.18" cy="821.17" r="3" fill="black "/><text x="1320.18" y="816.17" fill="white" font-size="12">Mauritius</text>
+<circle cx="916.48" cy="483.87" r="3" fill="black "/><text x="921.48" y="478.87" fill="white" font-size="12">Sudan</text>
+<circle cx="329.43" cy="859.71" r="3" fill="black "/><text x="334.43" y="854.71" fill="white" font-size="12">Saint Helena</text>
+<circle cx="984.61" cy="679.19" r="3" fill="black "/><text x="989.61" y="674.19" fill="white" font-size="12">Tanzania</text>
+<circle cx="810.29" cy="924.87" r="3" fill="black "/><text x="815.29" y="919.87" fill="white" font-size="12">South Africa</text>
+<circle cx="1096.95" cy="494.41" r="3" fill="black "/><text x="1101.95" y="489.41" fill="white" font-size="12">Djibouti</text>
+<circle cx="1066.31" cy="521.63" r="3" fill="black "/><text x="1071.31" y="516.63" fill="white" font-size="12">Ethiopia</text>
+<circle cx="1115.64" cy="735.11" r="3" fill="black "/><text x="1120.64" y="730.11" fill="white" font-size="12">Comoros</text>
+<circle cx="593.61" cy="435.68" r="3" fill="black "/><text x="598.61" y="430.68" fill="white" font-size="12">Niger</text>
+<circle cx="881.94" cy="747.90" r="3" fill="black "/><text x="886.94" y="742.90" fill="white" font-size="12">Zambia</text>
+<circle cx="925.01" cy="342.11" r="3" fill="black "/><text x="930.01" y="337.11" fill="white" font-size="12">Egypt</text>
+<circle cx="287.78" cy="368.57" r="3" fill="black "/><text x="292.78" y="363.57" fill="white" font-size="12">Western Sahara</text>
+<circle cx="252.42" cy="477.98" r="3" fill="black "/><text x="257.42" y="472.98" fill="white" font-size="12">Gambia</text>
+<circle cx="1285.13" cy="662.03" r="3" fill="black "/><text x="1290.13" y="657.03" fill="white" font-size="12">Seychelles</text>
+<circle cx="1149.59" cy="562.18" r="3" fill="black "/><text x="1154.59" y="557.18" fill="white" font-size="12">Somalia</text>
+<circle cx="748.96" cy="457.55" r="3" fill="black "/><text x="753.96" y="452.55" fill="white" font-size="12">Chad</text>
+<circle cx="487.76" cy="526.97" r="3" fill="black "/><text x="492.76" y="521.97" fill="white" font-size="12">Togo</text>
+<circle cx="1055.99" cy="460.34" r="3" fill="black "/><text x="1060.99" y="455.34" fill="white" font-size="12">Eritrea</text>
+<circle cx="254.32" cy="494.63" r="3" fill="black "/><text x="259.32" y="489.63" fill="white" font-size="12">Guinea-Bissau</text>
+<circle cx="417.45" cy="436.06" r="3" fill="black "/><text x="422.45" y="431.06" fill="white" font-size="12">Mali</text>
+<circle cx="572.19" cy="612.62" r="3" fill="black "/><text x="577.19" y="607.62" fill="white" font-size="12">São Tomé and Príncipe</text>
+</svg>
